@@ -19,3 +19,4 @@
 | RF-13 | Validar organizacion a la cual pertenece | Desarrollador | Cliente |
 | RF-14 | Verificar identidad | Desarrollador | Cliente |
 | RF-15 | Generar Historial de viajes | Desarrollador | Cliente |
+| RF-16 | Notificar usuarios con diferente informacion acerca de la reserva o el viaje | Desarrollador | Cliente |
