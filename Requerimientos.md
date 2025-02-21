@@ -16,3 +16,4 @@
 | RF-10 | Añadir comentarios al conductor | Desarrollador | Pasajero |
 | RF-11 | Añadir comentarios al pasajero | Desarrollador | Conductor |
 | RF-12 | Validar organizacion a la cual pertenece | Desarrollador | Cliente |
+| RF-13 | Verificar identidad | Desarrollador | Cliente |
