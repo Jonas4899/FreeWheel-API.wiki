@@ -1,6 +1,4 @@
-<div align="center">
-    <h1>Requerimientos</h1>
-</div>
+<h1 align="center">Requerimientos</h1>
 
 ## Requerimientos funcionales
 
