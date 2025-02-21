@@ -10,4 +10,6 @@
 | RF-04 | Ofertar un viaje | Desarrollador | Cliente |
 | RF-05 | Aceptación o rechazo de gente por parte de quien oferta el viaje | Desarrollador | Cliente |
 | RF-06 | Chat interno para hablar con las personas del viaje | Desarrollador | Cliente |
-|RF-07| Registro de vehiculo| Desarrollador | Conductor |
+| RF-07 | Registro de vehiculo| Desarrollador | Conductor |
+| RF-08 | Calificar conductor | Desarrollador | Pasajero |
+| RF-09 | Calificar pasajero | Desarrollador | Conductor |
