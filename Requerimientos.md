@@ -13,3 +13,5 @@
 | RF-07 | Registro de vehiculo| Desarrollador | Conductor |
 | RF-08 | Calificar conductor | Desarrollador | Pasajero |
 | RF-09 | Calificar pasajero | Desarrollador | Conductor |
+| RF-10 | Añadir comentarios al conductor | Desarrollador | Pasajero |
+| RF-11 | Añadir comentarios al pasajero | Desarrollador | Conductor |
