@@ -9,8 +9,8 @@
 | RF-03 | Buscar ofertas de viaje | @JonathanSalcedo | Cliente |
 | RF-04 | Ofertar un viaje | @JonathanSalcedo | Cliente |
 | RF-05 | Aceptación o rechazo de gente por parte de quien oferta el viaje | @JonathanSalcedo | Cliente |
-| RF-06 | Cancelar viaje | @JonathanSalcedo | Cliente |
-| RF-07 | Chat interno para hablar con las personas del viaje | @JonathanSalcedo | Cliente |
+| RF-06 | Cancelar viaje | @JuanRomero | Cliente |
+| RF-07 | Chat interno para hablar con las personas del viaje | @JuanRomero | Cliente |
 | RF-08 | El sistema debe permitir a los usuarios que deseen prestar el servicio como conductores registrar uno o varios vehículos. Para el proceso, el usuario deberá registrar los siguientes datos correspondientes al vehículo: Placa (validar formato), Marca, Modelo, Año (validar número), Color, Tipo de vehículo y capacidad de pasajeros. Adicionalmente, se solicitarán los siguientes documentos: Licencia de transito (a nombre del usuario), Póliza de Seguro Obligatorio de Accidentes de Tránsito (SOAT) vigente y el certificado vigente de la Revisión técnico mecanica. | @JuanRomero | Conductor |
 | RF-09 | El sistema debe permitir que tanto conductores como pasajeros califiquen su experiencia al final de cada viaje, proporcionando una puntuación de 1 a 5 estrellas y, opcionalmente, un comentario detallado, con el fin de mejorar la confianza y la calidad del servicio. Al final de cada servicio el sistema debe mostar una recordatorio para dejar la valoración correspondiente. | @JuanRomero | Cliente |
 | RF-10 | Generar Historial de viajes | @JuanRomero | Cliente |
