@@ -1,5 +1,6 @@
-# FreeWheel
-## Descripción del producto 🚘
+<div align="center">
+  <h1>FreeWheel</h1>
+</div>
 
 FreeWheel es una aplicación móvil diseñada para la plataforma Android con el objetivo de facilitar el carpooling, el cual es una modalidad de transporte que consiste en compartir un vehículo con personas que tienen destinos similares, ofreciendo una solución práctica y económica para el transporte diario. La aplicación permite a los conductores publicar sus rutas y asientos disponibles, mientras que los pasajeros pueden buscar y reservar viajes que se adapten a sus necesidades.
 ### Caracteristicas:
