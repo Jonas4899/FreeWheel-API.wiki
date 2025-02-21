@@ -1,5 +1,5 @@
 - [Inicio](Home)
 
-<h2 align="center">Analisis</h2>
+**Analisis**
 
 1. [Requerimientos](Requerimientos)
