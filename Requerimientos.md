@@ -11,10 +11,7 @@
 | RF-05 | Aceptación o rechazo de gente por parte de quien oferta el viaje | @JonathanSalcedo | Cliente |
 | RF-06 | Cancelar viaje | @JonathanSalcedo | Cliente |
 | RF-07 | Chat interno para hablar con las personas del viaje | @JonathanSalcedo | Cliente |
-| RF-08 | Registro de vehiculo| @JuanRomero | Conductor |
-| RF-09 | Calificar conductor | @JuanRomero | Pasajero |
-| RF-10 | Calificar pasajero | @JuanRomero | Conductor |
-| RF-11 | Añadir comentarios al conductor | @JuanRomero | Pasajero |
-| RF-12 | Añadir comentarios al pasajero | @JuanRomero | Conductor |
+| RF-08 | El sistema debe permitir registrar uno o varios vehiculos a los usuarios que deseen prestar el servicio como conductores. Para el proceso, el usuario debera registrar los siguientes datos correspondientes al vehiculo: Placa, Marca, Modelo, Año, Color, Tipo de vehiculo y capacidad de pasajeros. | @JuanRomero | Conductor |
+| RF-09 | El sistema debe permitir que tanto conductores como pasajeros califiquen su experiencia al final de cada viaje, proporcionando una puntuación de 1 a 5 estrellas y, opcionalmente, un comentario detallado, con el fin de mejorar la confianza y la calidad del servicio. | @JuanRomero | Cliente |
 | RF-13 | Generar Historial de viajes | @JuanRomero | Cliente |
 | RF-14 | Notificar usuarios con diferente informacion acerca de la reserva o el viaje | @JuanRomero | Cliente |
