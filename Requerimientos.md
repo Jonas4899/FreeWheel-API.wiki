@@ -9,11 +9,13 @@
 | RF-03 | Buscar ofertas de viaje | Desarrollador | Cliente |
 | RF-04 | Ofertar un viaje | Desarrollador | Cliente |
 | RF-05 | Aceptación o rechazo de gente por parte de quien oferta el viaje | Desarrollador | Cliente |
-| RF-06 | Chat interno para hablar con las personas del viaje | Desarrollador | Cliente |
-| RF-07 | Registro de vehiculo| Desarrollador | Conductor |
-| RF-08 | Calificar conductor | Desarrollador | Pasajero |
-| RF-09 | Calificar pasajero | Desarrollador | Conductor |
-| RF-10 | Añadir comentarios al conductor | Desarrollador | Pasajero |
-| RF-11 | Añadir comentarios al pasajero | Desarrollador | Conductor |
-| RF-12 | Validar organizacion a la cual pertenece | Desarrollador | Cliente |
-| RF-13 | Verificar identidad | Desarrollador | Cliente |
+| RF-06 | Cancelar viaje | Desarrollador | Cliente |
+| RF-07 | Chat interno para hablar con las personas del viaje | Desarrollador | Cliente |
+| RF-08 | Registro de vehiculo| Desarrollador | Conductor |
+| RF-09 | Calificar conductor | Desarrollador | Pasajero |
+| RF-10 | Calificar pasajero | Desarrollador | Conductor |
+| RF-11 | Añadir comentarios al conductor | Desarrollador | Pasajero |
+| RF-12 | Añadir comentarios al pasajero | Desarrollador | Conductor |
+| RF-13 | Validar organizacion a la cual pertenece | Desarrollador | Cliente |
+| RF-14 | Verificar identidad | Desarrollador | Cliente |
+| RF-15 | Generar Historial de viajes | Desarrollador | Cliente |
