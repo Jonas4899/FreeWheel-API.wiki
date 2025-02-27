@@ -2,11 +2,10 @@
 
 | Código | Nombre | Descripción | Responsable |
 |---|---|---|---|
-| US-01 | Registro de usuario organizacional | Como usuario de una organización registrada, quiero crear una cuenta proporcionando un código de organización válido, correo electrónico institucional, contraseña y tipo de perfil, para poder utilizar el sistema de carpooling. | @JonathanSalcedo |
-| US-02 | Validación de código de organización | Como usuario, quiero que el sistema valide el código de organización para asegurar que es una organización registrada. | @JonathanSalcedo |
-| US-03 | Validación de dominio de correo electrónico institucional | Como usuario, quiero que el sistema valide que el dominio de mi correo electrónico institucional coincide con el dominio de la organización. | @JonathanSalcedo |
-| US-04 | Cumplimiento de reglas de contraseña | Como usuario, quiero que el sistema me obligue a crear una contraseña que cumpla con las reglas de complejidad (longitud mínima, mayúscula, minúscula, número, carácter especial). | @JonathanSalcedo |
-| US-05 | Subir foto de perfil opcional | Como usuario, quiero tener la opción de subir una foto de perfil durante el registro. | @JonathanSalcedo |
+| HU-01 | Registro de usuario organizacional | Como usuario de una organización registrada, quiero crear una cuenta proporcionando un código de organización válido, correo electrónico institucional, contraseña y tipo de perfil, para poder utilizar el sistema de carpooling. | @JonathanSalcedo |
+| HU-02 | Validación de código de organización | Como usuario, quiero que el sistema valide el código de organización para asegurar que es una organización registrada. | @JonathanSalcedo |
+| HU-03 | Validación de dominio de correo electrónico institucional | Como usuario, quiero que el sistema valide que el dominio de mi correo electrónico institucional coincide con el dominio de la organización. | @JonathanSalcedo |
+| HU-05 | Subir foto de perfil opcional | Como usuario, quiero tener la opción de subir una foto de perfil durante el registro. | @JonathanSalcedo |
 | US-06 | Selección de tipo de perfil | Como usuario, quiero seleccionar mi tipo de perfil (Conductor, Pasajero, Ambos) durante el registro. | @JonathanSalcedo |
 | US-07 | Inicio de sesión de usuario registrado | Como usuario registrado, quiero iniciar sesión utilizando mi correo electrónico institucional y contraseña, para poder acceder a la aplicación de carpooling. | @JonathanSalcedo |
 | US-08 | Validación de credenciales de inicio de sesión | Como usuario registrado, quiero que el sistema valide mis credenciales de inicio de sesión. | @JonathanSalcedo |
