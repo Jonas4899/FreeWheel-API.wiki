@@ -1,5 +1,5 @@
 - [Inicio](Home)
 
-**Analisis**
-
-1. [Requerimientos](Requerimientos)
+**Análisis**
+- [Requerimientos](Requerimientos)
+- [Historias de Usuario](Historias-de-Usuario)
