@@ -27,7 +27,7 @@
 | [HU-23](HU-23) | Notificación de cancelación del viaje (Conductor) | Como conductor, quiero recibir una notificación en caso de cancelación del viaje, para estar informado y evitar esperas innecesarias. | @JuanRomero |
 | [HU-24](HU-24) | Notificación de pago recibido (Conductor) | Como conductor, quiero recibir una notificación cuando reciba un pago, para tener un registro de mis ingresos. | @JuanRomero |
 | [HU-25](HU-25) | Notificación de calificación y comentario (Conductor) | Como conductor, quiero recibir una notificación cuando obtenga una calificación o comentario de un pasajero, para conocer su opinión sobre mi servicio. | @JuanRomero |
-| [HU-26](HU-26) | Notificación de confirmación de reserva (Pasajero) | Como pasajero, quiero recibir una notificación de confirmación de reserva, para tener la seguridad de que mi viaje está confirmado. @JuanRomero |
+| [HU-26](HU-26) | Notificación de confirmación de reserva (Pasajero) | Como pasajero, quiero recibir una notificación de confirmación de reserva, para tener la seguridad de que mi viaje está confirmado. | @JuanRomero |
 | [HU-27](HU-27) | Notificación de conductor cerca (Pasajero) | Como pasajero, quiero recibir una notificación cuando el conductor esté cerca del punto de encuentro, para poder prepararme para el viaje. | @JuanRomero |
 | [HU-28](HU-28) | Notificación de llegada del conductor (Pasajero) | Como pasajero, quiero recibir una notificación cuando el conductor haya llegado al lugar de recogida, para saber que puedo ir al punto de encuentro. | @JuanRomero |
 | [HU-29](HU-29) | Notificación de cancelación del viaje (Pasajero) | Como pasajero, quiero recibir una notificación en caso de cancelación del viaje, para poder buscar una alternativa. | @JuanRomero |
