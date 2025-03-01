@@ -8,3 +8,7 @@
 | [HU-04](HU-04) | Reserva de asientos en viajes compartidos | Como usuario "Pasajero" o "Ambos", quiero poder reservar asientos en una oferta de viaje para asegurar mi lugar y coordinar el traslado con el conductor. | @JonathanSalcedo |
 | [HU-05](HU-05) | Publicación de oferta de viaje compartido | Como usuario "Conductor" o "Ambos", quiero publicar ofertas de viajes compartidos para que otros usuarios puedan reservar asientos y optimizar mis costos de traslado. | @JonathanSalcedo |
 | [HU-06](HU-06) | Recomendación de rango de precio por asiento | Como usuario "Conductor" o "Ambos", quiero que el sistema me recomiende un rango de precio por asiento para ofrecer un precio justo a los pasajeros por el servicio. | @JonathanSalcedo |
+| [HU-07](HU-07) | Cancelación temprana por parte del conductor | Como conductor, quiero poder cancelar un viaje sin penalización si aún no he aceptado pasajeros, si lo hago con más de 3 horas de anticipación o si se me presenta alguna emergencia que pueda comprobar, para evitar penalizaciones injustas. | @JuanRomero |
+| [HU-08](HU-08) | Advertencia por cancelacion tardia por parte del conductor | Como conductor, quiero recibir una notificación de advertencia clara si cancelo un viaje con menos de 3 horas de anticipación, para entender las posibles consecuencias. | @JuanRomero |
+| [HU-09](HU-09) | Cancelación temprana por parte de un pasajero | Como pasajero, quiero poder cancelar un viaje sin penalización si lo hago con más de 3 horas de anticipación | @JuanRomero |
+| [HU-10](HU-10) |
