@@ -4,7 +4,7 @@ Historia de usuario Pivote seleccionada:
 
 | ID | Título | Complejidad | Horas |  
 |---|---|---|---|  
-|[HU-04](HU-04)|Reserva de asientos en viajes compartidos||||||   
+|[HU-04](HU-04)|Reserva de asientos en viajes compartidos| L |||||   
 
 Historias de usuario restantes
 
