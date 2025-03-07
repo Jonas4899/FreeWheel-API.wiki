@@ -4,7 +4,7 @@ Historia de usuario Pivote seleccionada:
 
 | ID | Título | Complejidad | Horas |  
 |---|---|---|---|  
-|[HU-01](HU-01)|Registro de usuario organizacional|||  
+|[HU-04](HU-04)|Reserva de asientos en viajes compartidos||||||   
 
 Historias de usuario restantes
 
@@ -13,7 +13,6 @@ Historias de usuario restantes
 |[HU-01](HU-01)|Registro de usuario organizacional||||||
 |[HU-02](HU-02)|Inicio de sesión de usuario||||||
 |[HU-03](HU-03)|Búsqueda de viajes compartidos||||||  
-|[HU-04](HU-04)|Reserva de asientos en viajes compartidos||||||  
 |[HU-05](HU-05)|Publicación de oferta de viaje compartido||||||  
 |[HU-06](HU-06)|Recomendación de rango de precio por asiento||||||  
 |[HU-07](HU-07)|Cancelación temprana por parte del conductor||||||  
