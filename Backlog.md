@@ -2,8 +2,8 @@
 
 | ID | Titulo | Complejidad | Horas | Sprint 1 | Sprint 2 | Sprint 3 |
 |---|---|---|---|---|---|---|
-|[HU-01](HU-01)|Registro de usuario organizacional||||| 
-|[HU-02](HU-02)|Inicio de sesión de usuario|||||| 
+|[HU-01](HU-01)|Registro de usuario organizacional||||||
+|[HU-02](HU-02)|Inicio de sesión de usuario||||||
 |[HU-03](HU-03)|Búsqueda de viajes compartidos||||||  
 |[HU-04](HU-04)|Reserva de asientos en viajes compartidos||||||  
 |[HU-05](HU-05)|Publicación de oferta de viaje compartido||||||  
