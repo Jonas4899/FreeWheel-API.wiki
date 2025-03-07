@@ -1,6 +1,6 @@
 # Backlog
 
-## Historia de usuario Pivote seleccionada:  
+Historia de usuario Pivote seleccionada:  
 
 | ID | Título | Complejidad | Horas |  
 |---|---|---|---|  
