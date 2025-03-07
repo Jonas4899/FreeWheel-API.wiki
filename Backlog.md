@@ -1,5 +1,10 @@
 # Backlog
 
+Historia de usuario Pivote seleccionada:
+| ID | Titulo | Complejidad | Horas |
+|---|---|---|---|---|---|---|
+|[HU-01](HU-01)|Registro de usuario organizacional|||
+
 | ID | Titulo | Complejidad | Horas | Sprint 1 | Sprint 2 | Sprint 3 |
 |---|---|---|---|---|---|---|
 |[HU-01](HU-01)|Registro de usuario organizacional||||||
