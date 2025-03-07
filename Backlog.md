@@ -6,6 +6,7 @@ Historia de usuario Pivote seleccionada:
 |---|---|---|---|  
 |[HU-01](HU-01)|Registro de usuario organizacional|||  
 
+Historias de usuario restantes
 
 | ID | Titulo | Complejidad | Horas | Sprint 1 | Sprint 2 | Sprint 3 |
 |---|---|---|---|---|---|---|
