@@ -5,7 +5,7 @@ Historia de usuario Pivote seleccionada:
 | ID | Título | Complejidad | Horas |  
 |---|---|---|---|  
 |[HU-04](HU-04)|Reserva de asientos en viajes compartidos| <div align="center"><b>L</b></div> |||||
-## Actividades
+### Actividades
 A continuacion se detallan las actividades necesarias para completar la historia de usuario pivote.
 | ID | Descripcion |Estimacion de horas|
 |---|---|---|
