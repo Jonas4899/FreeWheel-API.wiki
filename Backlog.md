@@ -11,7 +11,7 @@ A continuacion se detallan las actividades necesarias para completar la historia
 |---|---|---|
 |1|Diseño de la arquitectura|4|   
 
-Historias de usuario restantes
+## Historias de usuario
 
 | ID | Titulo | Complejidad | Horas | Sprint 1 | Sprint 2 | Sprint 3 |
 |---|---|---|---|---|---|---|
