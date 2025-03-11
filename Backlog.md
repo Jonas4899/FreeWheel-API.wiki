@@ -4,12 +4,17 @@ Historia de usuario Pivote seleccionada:
 
 | ID | Título | Complejidad | Horas |  
 |---|---|---|---|  
-|[HU-04](HU-04)|Reserva de asientos en viajes compartidos| <div align="center"><b>L</b></div> |||||
+|[HU-04](HU-04)| Reserva de asientos en viajes compartidos | <div align="center"><b>L</b></div> | 24 |
 ### Actividades
-A continuacion se detallan las actividades necesarias para completar la historia de usuario pivote.
-| ID | Descripcion |Estimacion de horas|
+A continuación se detallan las actividades necesarias para completar la historia de usuario pivote.
+| ID | Descripción |Estimación de horas|
 |---|---|---|
-|1|Diseño de la arquitectura|4|   
+|1| Desarrollo de las Interfaces (UI) | 5 |
+|2| Exponer Endpoints correspondientes en el backend | 3 |
+|3| Desarrollo de lógica de reserva | 7 |
+|4| Implementación con la base de datos | 4 |
+|5| Pruebas unitarias | 5 |
+|| **Total** | 24 |
 
 ## Historias de usuario
 
