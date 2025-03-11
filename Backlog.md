@@ -20,10 +20,11 @@ A continuación se detallan las actividades necesarias para completar la histori
 
 | ID | Titulo | Complejidad | Horas | Sprint 1 | Sprint 2 | Sprint 3 |
 |---|---|---|---|---|---|---|
-|[HU-01](HU-01)| ✅ Registro de usuario organizacional||||||
-|[HU-02](HU-02)| ✅ Inicio de sesión de usuario||||||
-|[HU-03](HU-03)| ✅ Búsqueda de viajes compartidos||||||  
-|[HU-05](HU-05)| ✅ Publicación de oferta de viaje compartido||||||  
+|[HU-01](HU-01)| ✅ Registro de usuario organizacional| M | 15 |X|||
+|[HU-02](HU-02)| ✅ Inicio de sesión de usuario| S | 10 |X|||
+|[HU-03](HU-03)| ✅ Búsqueda de viajes compartidos| M | 15 |X|||
+|[HU-04](HU-04)| ✅ Reserva de asientos en viajes compartidos| L | 24 |X|||  
+|[HU-05](HU-05)| ✅ Publicación de oferta de viaje compartido| L | 25 |X|||  
 |[HU-06](HU-06)|Recomendación de rango de precio por asiento||||||  
 |[HU-07](HU-07)| ✅ Cancelación temprana por parte del conductor||||||  
 |[HU-08](HU-08)| ✅ Cancelación temprana por parte de un pasajero||||||  
@@ -31,7 +32,7 @@ A continuación se detallan las actividades necesarias para completar la histori
 |[HU-10](HU-10)|Cobro en caso de que un pasajero no se presente||||||  
 |[HU-11](HU-11)| ✅ Habilitar chat al confirmar viaje||||||  
 |[HU-12](HU-12)| ✅ Recibir notificaciones del chat de viaje||||||  
-|[HU-13](HU-13)| ✅ Registro de vehículo||||||  
+|[HU-13](HU-13)| ✅ Registro de vehículo| L | 24 |X|||  
 |[HU-14](HU-14)| ✅ Calificar experiencia de viaje||||||  
 |[HU-15](HU-15)|Dejar un comentario en la calificación||||||  
 |[HU-16](HU-16)|Recordatorio de calificación||||||  
