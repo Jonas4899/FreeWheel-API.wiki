@@ -6,4 +6,4 @@
 - [Backlog](Backlog)
 
 **Daily Scrum**
-- [Daily'sSprint](Daily'sSprint)
+- [Daily's Sprint](Daily's Sprint)
