@@ -4,3 +4,6 @@
 - [Requerimientos](Requerimientos)
 - [Historias de Usuario](Historias-de-Usuario)
 - [Backlog](Backlog)
+
+**Daily Scrum**
+- [Daily](Daily)
