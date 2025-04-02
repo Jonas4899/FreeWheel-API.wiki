@@ -1,6 +1,7 @@
 
 ## Daily Sprints
-Daily 1: Fecha 26-03-2025 Hora: 4:00pm
+### Daily 1
+Fecha 26-03-2025 Hora: 4:00pm
 
 |HU|Desarrollador|¿Qué hice?|¿Qué hago?|¿Qué voy a hacer?|
 |---|---|---|---|---|
