@@ -1,6 +1,5 @@
-## Daily Scrum
 
-Daily Scrum 1: Fecha 26-03-2025 Hora: 4:00pm
+###Daily Sprint 1: Fecha 26-03-2025 Hora: 4:00pm
 
 |HU|Desarrollador|¿Qué hice?|¿Qué voy a hacer?|
 |---|---|---|---|
