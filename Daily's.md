@@ -2,7 +2,7 @@
 ## Daily Sprints
 Daily 1: Fecha 26-03-2025 Hora: 4:00pm
 
-|HU|Desarrollador|¿Qué hice?|¿Qué voy a hacer?|
+|HU|Desarrollador|¿Qué hice?|¿Qué hago?|¿Qué voy a hacer?|
 |---|---|---|---|
-|HU-13|JuanFelipeRomero|Desarrollar la lógica para registrar un conductor con su respectivo vehículo pero sin la subida de archivos | Implementar un servicio de almacenamiento en la nube para poder registrar un vehículo con sus respectivos documentos, de tal forma que en la base de datos se guarde la URL proporcionada|
-|HU-01|Jonas489|Desarrollar el endpoint con su lógica respectiva para registrar un usuario organizacional, pero sin la subida de una foto de perfil | Pruebas respectivas para testear el endpoint |
+|HU-13|JuanFelipeRomero|Desarrollar la lógica para registrar un conductor con su respectivo vehículo pero sin la subida de archivos | | Implementar un servicio de almacenamiento en la nube para poder registrar un vehículo con sus respectivos documentos, de tal forma que en la base de datos se guarde la URL proporcionada|
+|HU-01|Jonas489|Desarrollar el endpoint con su lógica respectiva para registrar un usuario organizacional, pero sin la subida de una foto de perfil | | Pruebas respectivas para testear el endpoint |
