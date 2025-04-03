@@ -1,5 +1,5 @@
 
-## Daily Sprints
+## Dailys Sprint 1
 ### Daily 2
 📅<b>Fecha:</b> 02-04-2025<br>🕒<b>Hora:</b> 6:00pm
 |HU|Desarrollador|¿Qué hice?|¿Qué hago?|¿Qué voy a hacer?|
