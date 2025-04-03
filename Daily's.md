@@ -13,4 +13,4 @@
 |HU|Desarrollador|¿Qué hice?|¿Qué hago?|¿Qué voy a hacer?|
 |---|---|---|---|---|
 |HU-13|JuanFelipeRomero|Desarrollar la lógica para registrar un conductor con su respectivo vehículo pero sin la subida de archivos |Implementar un servicio de almacenamiento en la nube para poder registrar un vehículo con sus respectivos documentos, de tal forma que en la base de datos se guarde la URL proporcionada|Realizar las respectivas pruebas con el servicio de almacenamiento en la nube para verificar que los archivos se suben correctamente|
-|HU-01|Jonas489|Desarrollar el endpoint con su lógica respectiva para registrar un usuario organizacional, pero sin la subida de una foto de perfil | | Pruebas respectivas para testear el endpoint |
+|HU-01|Jonas489|Desarrollar el endpoint con su lógica respectiva para registrar un usuario organizacional, pero sin la subida de una foto de perfil | Escribir pruebas unitarias para el endpoint de registro de usuario. | Pruebas respectivas para testear el endpoint |
