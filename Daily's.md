@@ -4,7 +4,8 @@
 📅<b>Fecha:</b> 02-04-2025<br>🕒<b>Hora:</b> 6:00pm
 |HU|Desarrollador|¿Qué hice?|¿Qué hago?|¿Qué voy a hacer?|
 |---|---|---|---|---|
-||||||
+|HU-13|JuanFelipeRomero||||
+|HU-01|Jonas489||||
 
 ### Daily 1
 📅<b>Fecha:</b> 26-03-2025<br>🕒<b>Hora:</b> 4:00pm
