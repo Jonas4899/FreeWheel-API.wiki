@@ -4,7 +4,7 @@
 📅<b>Fecha:</b> 02-04-2025<br>🕒<b>Hora:</b> 6:00pm
 |HU|Desarrollador|¿Qué hice?|¿Qué hago?|¿Qué voy a hacer?|
 |---|---|---|---|---|
-|HU-13|JuanFelipeRomero||||
+|HU-13|JuanFelipeRomero|Implementé la subida de archivos en el registro de vehiculo|Crear un plan pruebas con en base en los criterios de aceptación|Ejecutar el plan de pruebas para validar la historia de usuario|
 |HU-01|Jonas489||||
 
 ### Daily 1
