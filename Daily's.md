@@ -4,8 +4,8 @@
 📅<b>Fecha:</b> 09-04-2025<br>🕒<b>Hora:</b> 8:00pm
 |HU|Desarrollador|¿Qué hice?|¿Qué hago?|¿Qué voy a hacer?|
 |---|---|---|---|---|
-|HU-13|JuanFelipeRomero|Inicialice el repositorio para el desarrollo del frontend en Flutter| Desarrollar la interfaz del home de la app| Desarrollar las interfaces del registro de conductor y vehiculo|
-|HU-01|Jonas489| Finalice el endpoint de busqueda de viaje compartidos | Desarrollar el formulario de registro de usuario organizacional en el frontend| Desarrollar la solicitud de registro de usuario desde el frontend al backend|
+|[HU-13](HU-13)|JuanFelipeRomero|Inicialice el repositorio para el desarrollo del frontend en Flutter| Desarrollar la interfaz del home de la app| Desarrollar las interfaces del registro de conductor y vehiculo|
+|[HU-01](HU-01) / [HU-03](HU-03)|Jonas489| Finalice el endpoint de busqueda de viaje compartidos | Desarrollar el formulario de registro de usuario organizacional en el frontend| Desarrollar la solicitud de registro de usuario desde el frontend al backend|
 
 ### Daily 2
 📅<b>Fecha:</b> 02-04-2025<br>🕒<b>Hora:</b> 6:00pm
