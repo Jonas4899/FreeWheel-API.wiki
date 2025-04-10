@@ -1,5 +1,12 @@
 
 ## Dailys Sprint 1
+### Daily 3
+📅<b>Fecha:</b> 09-04-2025<br>🕒<b>Hora:</b> 8:00pm
+|HU|Desarrollador|¿Qué hice?|¿Qué hago?|¿Qué voy a hacer?|
+|---|---|---|---|---|
+|HU-13|JuanFelipeRomero| | ||
+|HU-01|Jonas489|  |  | |
+
 ### Daily 2
 📅<b>Fecha:</b> 02-04-2025<br>🕒<b>Hora:</b> 6:00pm
 |HU|Desarrollador|¿Qué hice?|¿Qué hago?|¿Qué voy a hacer?|
