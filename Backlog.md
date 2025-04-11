@@ -23,8 +23,8 @@ A continuación se detallan las actividades necesarias para completar la histori
 |[HU-01](HU-01)| Registro de usuario organizacional| M | 15 |X|||||
 |[HU-02](HU-02)| Inicio de sesión de usuario| S | 10 |X|||||
 |[HU-03](HU-03)| Búsqueda de viajes compartidos| M | 15 |X|||||
-|[HU-04](HU-04)| Reserva de asientos en viajes compartidos|L| 24 |X|||||
-|[HU-05](HU-05)| Publicación de oferta de viaje compartido|| 25 ||||||
+|[HU-04](HU-04)| Reserva de asientos en viajes compartidos|| 24 ||||||
+|[HU-05](HU-05)| Publicación de oferta de viaje compartido|L| 25 |X|||||
 |[HU-07](HU-07)| Cancelación temprana por parte del conductor||||||||
 |[HU-08](HU-08)| Cancelación temprana por parte de un pasajero||||||||
 |[HU-11](HU-11)| Habilitar chat al confirmar viaje||||||||
