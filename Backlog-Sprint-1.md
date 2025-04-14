@@ -1,6 +1,6 @@
 ## Backlog Sprint 1
 
-| ID | Titulo | Complejidad | Horas | Sprint 1 | Sprint 2 | Sprint 3 | Sprint 4 | Sprint 5|
+| ID | Titulo | Complejidad | Horas |
 |---|---|---|---|---|---|---|---|---|
 |[HU-01](HU-01)| Registro de usuario organizacional| M | 15 |
 |[HU-02](HU-02)| Inicio de sesión de usuario| S | 10 |
