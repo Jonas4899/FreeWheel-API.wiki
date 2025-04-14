@@ -1,3 +1,0 @@
-
-## Dailys Sprint 1
-
