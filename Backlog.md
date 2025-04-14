@@ -23,7 +23,7 @@ A continuación se detallan las actividades necesarias para completar la histori
 |[HU-01](HU-01)| Registro de usuario organizacional| M | 15 |X|||||
 |[HU-02](HU-02)| Inicio de sesión de usuario| S | 10 |X|||||
 |[HU-03](HU-03)| Búsqueda de viajes compartidos| M | 15 |X|||||
-|[HU-04](HU-04)| Reserva de asientos en viajes compartidos||||||||
+|[HU-04](HU-04)| Reserva de asientos en viajes compartidos||X||||||
 |[HU-05](HU-05)| Publicación de oferta de viaje compartido|L| 25 |X|||||
 |[HU-07](HU-07)| Cancelación temprana por parte del conductor||||||||
 |[HU-08](HU-08)| Cancelación temprana por parte de un pasajero||||||||
@@ -33,11 +33,11 @@ A continuación se detallan las actividades necesarias para completar la histori
 |[HU-14](HU-14)| Calificar experiencia de viaje||||||||
 |[HU-17](HU-17)| Historial de viajes para conductores||||||||
 |[HU-18](HU-18)| Historial de viajes para pasajeros||||||||
-|[HU-29](HU-29)| Visualización de lista de solicitudes pendientes||||||||
-|[HU-30](HU-30)| Visualización del perfil del pasajero desde la solicitud||||||||
-|[HU-31](HU-31)| Aceptar una solicitud de reserva||||||||
-|[HU-32](HU-32)| Rechazar una solicitud de reserva||||||||
-|[HU-33](HU-33)| Historial de solicitudes de reserva||||||||
+|[HU-29](HU-29)| Visualización de lista de solicitudes pendientes||X||||||
+|[HU-30](HU-30)| Visualización del perfil del pasajero desde la solicitud||X||||||
+|[HU-31](HU-31)| Aceptar una solicitud de reserva||X||||||
+|[HU-32](HU-32)| Rechazar una solicitud de reserva||X||||||
+|[HU-33](HU-33)| Historial de solicitudes de reserva||X||||||
 |[HU-35](HU-35)| Realizar pago en efectivo||||||||
 |[HU-38](HU-38)| Recibir pago en efectivo||||||||
 
