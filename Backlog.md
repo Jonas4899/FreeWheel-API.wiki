@@ -32,7 +32,7 @@ A continuación se detallan las actividades necesarias para completar la histori
 |[HU-13](HU-13)| Registro de vehículo| L | 24 |X|||||
 |[HU-14](HU-14)| Calificar experiencia de viaje||||||||
 |[HU-17](HU-17)| Historial de viajes para conductores||||||||
-|[HU-18](HU-18)| Historial de viajes para pasajeros||||||||
+|[HU-18](HU-18)| Historial de viajes para pasajeros|M|14||X||||
 |[HU-29](HU-29)| Visualización de lista de solicitudes pendientes|M|15||X||||
 |[HU-30](HU-30)| Visualización del perfil del pasajero desde la solicitud|M|14||X||||
 |[HU-31](HU-31)| Aceptar una solicitud de reserva|L|24||X||||
