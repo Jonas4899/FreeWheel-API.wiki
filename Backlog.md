@@ -37,7 +37,6 @@ A continuación se detallan las actividades necesarias para completar la histori
 |[HU-30](HU-30)| Visualización del perfil del pasajero desde la solicitud|M|14||X||||
 |[HU-31](HU-31)| Aceptar una solicitud de reserva|L|24||X||||
 |[HU-32](HU-32)| Rechazar una solicitud de reserva|L|24||X||||
-|[HU-33](HU-33)| Historial de solicitudes de reserva|M|15||X||||
 |[HU-35](HU-35)| Realizar pago en efectivo||||||||
 |[HU-38](HU-38)| Recibir pago en efectivo||||||||
 
