@@ -7,4 +7,3 @@
 |[HU-30](HU-30)| Visualización del perfil del pasajero desde la solicitud|M|14|
 |[HU-31](HU-31)| Aceptar una solicitud de reserva|L|24|
 |[HU-32](HU-32)| Rechazar una solicitud de reserva|L|24|
-|[HU-33](HU-33)| Historial de solicitudes de reserva|M|15|
