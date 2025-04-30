@@ -1,5 +1,5 @@
 ### Daily 2
-📅<b>Fecha:</b> 23-04-2003<br>🕒<b>Hora:</b> 10:00pm
+📅<b>Fecha:</b> 23-04-2025<br>🕒<b>Hora:</b> 10:00pm
 |HU|Desarrollador|¿Qué hice?|¿Qué hago?|¿Qué voy a hacer?|
 |---|---|---|---|---|
 |[HU-02](HU-02)|JuanFelipeRomero|Desarrolle la pantalla de de inicio de sesion de usuario y la conecte con el backend para que la funcionalidad este completa|Desarrollar la pantalla de perfil de usuario para mostrar su informacion en el momento en que se autentique| Desarrollar la pantalla y formularios de registro de conductor con su respectivo vehiculo|
