@@ -1,5 +1,5 @@
 ### Daily 3
-📅<b>Fecha:</b> 02-05-2025<br>🕒<b>Hora:</b> 08:00pm
+📅<b>Fecha:</b> 02-05-2025<br>🕒<b>Hora:</b> 09:30pm
 |HU|Desarrollador|¿Qué hice?|¿Qué hago?|¿Qué voy a hacer?|
 |---|---|---|---|---|
 |[HU-05](HU-05)|JuanFelipeRomero|Solucioné problemas relacionados al registro de vehiculo|Hacer pruebas para comprobar el funcionamiento correcto del flujo de registro de conductor y de vehiculo|Desarrollar la pantalla de la seccion de conductores, en donde puedran administrar sus viajes|
