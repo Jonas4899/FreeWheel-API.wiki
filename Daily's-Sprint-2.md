@@ -1,3 +1,10 @@
+### Daily 3
+📅<b>Fecha:</b> 02-05-2025<br>🕒<b>Hora:</b> 08:00pm
+|HU|Desarrollador|¿Qué hice?|¿Qué hago?|¿Qué voy a hacer?|
+|---|---|---|---|---|
+||JuanFelipeRomero||||
+||Jonas489||||
+
 ### Daily 2
 📅<b>Fecha:</b> 30-04-2025<br>🕒<b>Hora:</b> 09:30am
 |HU|Desarrollador|¿Qué hice?|¿Qué hago?|¿Qué voy a hacer?|
