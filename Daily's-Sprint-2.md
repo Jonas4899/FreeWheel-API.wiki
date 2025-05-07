@@ -3,7 +3,7 @@
 |HU|Desarrollador|¿Qué hice?|¿Qué hago?|¿Qué voy a hacer?|
 |---|---|---|---|---|
 |[HU-05](HU-05)|JuanFelipeRomero|Solucioné problemas relacionados al registro de vehiculo|Hacer pruebas para comprobar el funcionamiento correcto del flujo de registro de conductor y de vehiculo|Desarrollar la pantalla de la seccion de conductores, en donde puedran administrar sus viajes|
-||Jonas489||||
+|[HU-03](HU-03)|Jonas489|Resolvi problemas relacionados con la integración de Places API para el autocompletado de direcciones en la aplicación|Definiendo diseño para visualización de perfil del pasajero|Desarrollo de pantalla de perfil del pasajero|
 
 ### Daily 2
 📅<b>Fecha:</b> 30-04-2025<br>🕒<b>Hora:</b> 09:30am
