@@ -1,3 +1,10 @@
+### Daily 4
+📅<b>Fecha:</b> 07-05-2025<br>🕒<b>Hora:</b> 08:30pm
+|HU|Desarrollador|¿Qué hice?|¿Qué hago?|¿Qué voy a hacer?|
+|---|---|---|---|---|
+|[HU-05](HU-05)|JuanFelipeRomero| Desarrolle la pantalla para crear un viaje desde el perfil de conductor|Estoy conectando la pantalla desarrollada con el backend para crear viajes|Voy a realizar pruebas y validar la informacion para completar la HU|
+|[HU-03](HU-03)|Jonas489|Tuve un problema al momento de iniciar el proyecto, en el que sin razón alguna la base de datos no se está conectando al backend|Intentando solucionar el problema de conexión entre el backend con la base de datos|Probar el funcionamiento relacionado con visualizar el perfil del conductor desde la lista de viajes disponibles|
+
 ### Daily 3
 📅<b>Fecha:</b> 02-05-2025<br>🕒<b>Hora:</b> 09:30pm
 |HU|Desarrollador|¿Qué hice?|¿Qué hago?|¿Qué voy a hacer?|
