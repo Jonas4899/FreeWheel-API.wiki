@@ -27,8 +27,6 @@ A continuación se detallan las actividades necesarias para completar la histori
 |[HU-05](HU-05)| Publicación de oferta de viaje compartido|L| 25 |X|||||
 |[HU-07](HU-07)| Cancelación temprana por parte del conductor||||||||
 |[HU-08](HU-08)| Cancelación temprana por parte de un pasajero||||||||
-|[HU-11](HU-11)| Habilitar chat al confirmar viaje||||||||
-|[HU-12](HU-12)| Recibir notificaciones del chat de viaje||||||||
 |[HU-13](HU-13)| Registro de vehículo| L | 24 |X|||||
 |[HU-14](HU-14)| Calificar experiencia de viaje||||||||
 |[HU-17](HU-17)| Historial de viajes para conductores||||||||
@@ -47,6 +45,8 @@ A continuación se detallan las actividades necesarias para completar la histori
 |[HU-06](HU-06)|Recomendación de rango de precio por asiento|
 |[HU-9](HU-9)|Impacto en la calificación del usuario en caso de cancelación temprana|
 |[HU-10](HU-10)|Cobro en caso de que un pasajero no se presente|
+|[HU-11](HU-11)| Habilitar chat al confirmar viaje||||||||
+|[HU-12](HU-12)| Recibir notificaciones del chat de viaje||||||||
 |[HU-15](HU-15)|Dejar un comentario en la calificación|
 |[HU-16](HU-16)|Recordatorio de calificación|
 |[HU-19](HU-19)| Notificación de nueva solicitud de cupo (Conductor)|
