@@ -36,7 +36,7 @@ A continuación se detallan las actividades necesarias para completar la histori
 |[HU-31](HU-31)| Aceptar una solicitud de reserva|L|24||X||||
 |[HU-32](HU-32)| Rechazar una solicitud de reserva|L|24||X||||
 |[HU-35](HU-35)| Realizar pago en efectivo||||||||
-|[HU-40](HU-40)|Recibir pago por medio de una billetera digital||||||||
+|[HU-39](HU-39)|Recibir pago por medio de una billetera digital||||||||
 |[HU-40](HU-40) | Iniciar viaje en la aplicación|M|16|||X|||
 |[HU-41](HU-41) | Finalizar trayecto de un pasajero|M|16|||X|||
 |[HU-42](HU-42) | Finalizar viaje completo|M|16|||X|||
