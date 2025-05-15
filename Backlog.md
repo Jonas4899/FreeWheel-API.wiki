@@ -63,3 +63,6 @@ A continuación se detallan las actividades necesarias para completar la histori
 |[HU-37](HU-37)|Realizar pago por medio de una billetera digital|
 |[HU-39](HU-39)|Recibir pago a través de cuenta bancaria|  
 |[HU-40](HU-40)|Recibir pago por medio de una billetera digital|
+|[HU-40](HU-40) | Iniciar viaje en la aplicación|
+|[HU-41](HU-41) | Finalizar trayecto de un pasajero|
+|[HU-42](HU-42) | Finalizar viaje completo|
