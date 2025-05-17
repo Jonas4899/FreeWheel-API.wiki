@@ -3,7 +3,7 @@
 |HU|Desarrollador|¿Qué hice?|¿Qué hago?|¿Qué voy a hacer?|
 |---|---|---|---|---|
 |[HU-00](HU-00)| Juan Felipe Romero | | | |
-|[HU-00](HU-00)| Jonathan Salcedo | |  |  |
+|[HU-31](HU-31)| Jonathan Salcedo | El endpoint para aceptación de peticiones de viajes por parte de los pasajeros | Probando el endpoint que actualice la información no solo del estado de la solicitud, sino el número de asientos disponibles tambien | Pantalla correspondiente para poder aceptar la solicitud |
 
 ### Daily 1
 📅<b>Fecha:</b> 00-00-2025<br>🕒<b>Hora:</b> 00:00pm
