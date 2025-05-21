@@ -1,3 +1,28 @@
+### Daily 4
+📅<b>Fecha:</b> 21-05-2025<br>🕒<b>Hora:</b> 09:00 AM
+|HU|Desarrollador|¿Qué hice?|¿Qué hago?|¿Qué voy a hacer?|
+|---|---|---|---|---|
+|[HU-40](HU-40)|Jonathan Salcedo|Realice la conexión del frontend con el backend para completar la funcionalidad de aceptar y rechazar solicitudes de reserva.|Estoy iniciando el desarrollo del endpoint para iniciar un viaje correspondiente por parte del conductor|Continuar con las pruebas del endpoint correspondiente|
+|(Por definir)|[Nombre del Compañero]| | | |
+
+---
+
+### Daily 3
+📅<b>Fecha:</b> 19-05-2025<br>🕒<b>Hora:</b> 09:00 AM
+|HU|Desarrollador|¿Qué hice?|¿Qué hago?|¿Qué voy a hacer?|
+|---|---|---|---|---|
+|[HU-31](HU-31), [HU-32](HU-32)|Jonathan Salcedo|Trabajé en el backend para aceptar y rechazar solicitudes de reserva.|Estoy haciendo las pantallas de confirmación y de rechazo cuando uno hace una operación de esas.|Haré la conexión entre el front con el backend para que se complete la operación.|
+|(Por definir)|[Nombre del Compañero]| | | |
+
+---
+
+
+
+
+
+
+
+
 ### Daily 2
 📅<b>Fecha:</b> 16-50-2025<br>🕒<b>Hora:</b> 09:30pm
 |HU|Desarrollador|¿Qué hice?|¿Qué hago?|¿Qué voy a hacer?|
