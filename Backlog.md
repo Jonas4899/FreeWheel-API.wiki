@@ -29,16 +29,12 @@ A continuación se detallan las actividades necesarias para completar la histori
 |[HU-08](HU-08)| Cancelación temprana por parte de un pasajero|M|14|||X|
 |[HU-13](HU-13)| Registro de vehículo| L | 24 |X|||
 |[HU-14](HU-14)| Calificar experiencia de viaje|M|16|||X|
-|[HU-17](HU-17)| Historial de viajes para conductores||||||
 |[HU-18](HU-18)| Historial de viajes para pasajeros|M|14||X||
 |[HU-29](HU-29)| Visualización de lista de solicitudes pendientes|M|15||X||
 |[HU-30](HU-30)| Visualización del perfil del pasajero desde la solicitud|M|14||X||
 |[HU-31](HU-31)| Aceptar una solicitud de reserva|L|24||X||
 |[HU-32](HU-32)| Rechazar una solicitud de reserva|L|24||X||
-|[HU-35](HU-35)| Realizar pago en efectivo||||||
-|[HU-39](HU-39)|Recibir pago por medio de una billetera digital||||||
 |[HU-40](HU-40) | Iniciar viaje en la aplicación|M|16|||X|
-|[HU-41](HU-41) | Finalizar trayecto de un pasajero|M|16|||X|
 |[HU-42](HU-42) | Finalizar viaje completo|M|16|||X|
 
 ## Backlog proyecto
